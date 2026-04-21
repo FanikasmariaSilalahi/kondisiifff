@@ -1,0 +1,15 @@
+harga = 50000
+jumlah = 6
+
+total = harga * jumlah
+
+if(total > 250000):
+    
+    diskon = total * 0.1
+    print("Total belanja :", total)
+    print("Diskon :", diskon)
+elif(total <= 250000):
+  
+    diskon = 0
+    print("Total belanja :", total)
+    print("Diskon :", diskon)
